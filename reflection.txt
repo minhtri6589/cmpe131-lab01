@@ -1,0 +1,5 @@
+Question 1: Based on this lab, why is using branches a powerful and safe way for a team of software engineers to collaborate on a single project? 
+Answer: Developers can work on different features or tasks at the same time on separate branches without interfering with each other's progress.
+
+Question 2: What problems might it prevent? 
+Answer: Branches provide a safe space to experiment new ideas, try out different approaches without committing potentially unstable changes to the main project.
